@@ -1,4 +1,4 @@
-**Welcome to the gnome-plist-editor wiki!**
+**Welcome to the gnome-plist-editor wiki!**  
 This has been cloned from https://cgit.sukimashita.com/gnome-plist-editor.git/  
 The original authors are Martin Szulecki, and Johathan Beck.  
 The code has been updated for gtk3-3.20 and requires the functions in the TODO to be added.  
